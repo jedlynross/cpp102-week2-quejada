@@ -1,5 +1,6 @@
+ACTIVITY 1
 Start
-Declare three variables: num1, num2, ans sum.
+Declare three variables: num1, num2, and sum.
 Ask the user to enter the first number.
 Store the first number in num1.
 Ask the user to enter the second number.
@@ -7,3 +8,10 @@ Store the second number in num2.
 Compute the sum: sum = num1 = num2
 Display the value of sum.
 End
+
+ACTIVITY 2
+Start
+Declare three variables: score1, score2, score3, and average.
+Ask the user to enter the first score.
+Store the value in score1.
+Ask the user to enter the second score.
