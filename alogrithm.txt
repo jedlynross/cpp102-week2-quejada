@@ -5,13 +5,27 @@ Ask the user to enter the first number.
 Store the first number in num1.
 Ask the user to enter the second number.
 Store the second number in num2.
-Compute the sum: sum = num1 = num2
+Compute the sum: sum = num1 + num2
 Display the value of sum.
 End
 
 ACTIVITY 2
-Start
+Start.
 Declare three variables: score1, score2, score3, and average.
-Ask the user to enter the first score.
+Ask the user to enter the first quiz score.
 Store the value in score1.
-Ask the user to enter the second score.
+Ask the user to enter the second quiz score.
+Store the value in score2
+Ask the user to enter the third quiz score.
+Store the value in score3
+Compute the average: average = (score1 + score2 + score3) / 3
+Display the average
+End
+
+ACTIVITY 3
+Start.
+Ask the user to enter a number. Store it as a number.
+Check if number MOD 2 equals 0.
+If yes, display "Even".
+If no, display "Odd".
+End.

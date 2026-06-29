@@ -1,6 +1,28 @@
+ACTIVITY 1
 Start
 INPUT num1
 INPUT num2
 sum = num1 + num2
 OUTPUT "The sum is", sum
 End
+
+ACTIVITY 2
+Start
+INPUT score1
+INPUT score2
+INPUT score3
+
+average = (score1 + score2 + score3)
+
+DISPLAY "Average = ", average
+End
+
+ACTIVITY 3
+Start
+INPUT number
+IF number MOD 2 = 0 THEN
+DISPLAY "Even"
+ELSE
+DISPLAY "Odd"
+END IF
+END
