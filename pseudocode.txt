@@ -1,0 +1,6 @@
+Start
+INPUT num1
+INPUT num2
+sum = num1 + num2
+OUTPUT "The sum is", sum
+End
